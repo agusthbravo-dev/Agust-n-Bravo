@@ -7,3 +7,138 @@
 .card {
     width: 100%;
 }
+
+.navbar.barra {
+    background-color: #171717;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.navbar .logo {
+    color: #ffc107;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+}
+
+.navbar .navbar-nav .nav-link {
+    color: white;
+}
+
+.btn.boton-navegar,
+.btn.boton-navegar:hover,
+.btn.boton-navegar:focus,
+.btn.boton-navegar:active {
+    background-color: #008cff;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.texto-portada {
+    color: #ffffff;
+    font-size: 2rem;
+}
+
+.pie {
+    background-color: #171717;
+    padding: 8px 15px;
+}
+
+.pie-contenido {
+    gap: 25px;
+}
+
+.pie p {
+    color: white;
+    font-weight: bold;
+    margin: 0;
+}
+
+.fondo-marcas {
+    background-image: url("imagenes/atras.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.local {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    overflow: hidden;
+}
+
+.local-foto {
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.local-contenido {
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.local-mapa {
+    flex: 1 1 500px;
+    max-width: 650px;
+}
+
+.local-mapa iframe {
+    width: 100%;
+    height: 400px;
+    border: 5px solid black;
+    border-radius: 10px;
+}
+
+.local-info {
+    flex: 1 1 250px;
+    max-width: 350px;
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.producto {
+    max-width: 320px;
+}
+
+.producto .card-img-top {
+    height: 300px;
+    object-fit: contain;
+}
+
+.producto .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.producto .btn {
+    margin-top: auto;
+}
+
+.fondo-cartas {
+    background-image: url("imagenes/atras.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.cuadro-desarrollo {
+    border: 3px solid #000;
+    border-radius: 8px;
+    padding: 2rem 3rem;
+    font-size: 2.5rem;
+    font-weight: bold;
+}

@@ -1,163 +1,95 @@
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>local de zapatillas</title>
-<link rel="stylesheet" href="style.css">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPARTA - Local de zapatillas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<nav class="navbar navbar-expand-lg" style="background-color: #171717; padding-top: 12px; padding-bottom: 12px;">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="#"></a>
+<body class="d-flex flex-column min-vh-100">
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
-            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+    <nav class="navbar navbar-expand-lg navbar-dark barra">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bolder fs-5 logo" href="index.html">
+                SPARTA
+            </a>
 
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-            <div class="navbar-nav">
-                <a class="nav-link active" style="color: white;" aria-current="page" href="index.html">SPARTA</a>
-                <a class="nav-link" style="color: white;" href="Marcas.html">Marcas</a>
-                <a class="nav-link" style="color: white;" href="Dirección.html">Dirección</a>
-                <a class="nav-link" style="color: white;" href="Carrito.html">Carrito</a>
-            </div>
-        </div>
-    </div>
-</nav>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-<div style="
-    background-image: url('imagenes/ChatGPT\ Image\ 12\ ago\ 2026\,\ 03_12_34\ p.m..png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    width: 100%;
-    min-height: 100vh;
-    padding: 50px 20px;
-">
-
-    <div class="container">
-        <div class="row g-4 justify-content-center">
-
-            <!-- ADIDAS -->
-            <div class="col-12 col-sm-6 col-lg-4">
-                <div class="card h-100">
-                    <img src="imagenes/logp adfpiou.webp" class="card-img-top" alt="Logo de Adidas">
-
-                    <div class="card-body text-center">
-                        <button type="button" class="btn btn-primary" href="Adidas.html">
-                            Entrar
-                        </button>
-                    </div>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" href="Marcas.html">Marcas</a>
+                    <a class="nav-link" href="Dirección.html">Dirección</a>
+                    <a class="nav-link" href="Carrito.html">Carrito</a>
                 </div>
             </div>
+        </div>
+    </nav>
 
-            <!-- PUMA -->
-            <div class="col-12 col-sm-6 col-lg-4">
-                <div class="card h-100">
-                    <img src="imagenes/Logo Puma.jpg" class="card-img-top" alt="Logo de Puma">
+    <main class="fondo-marcas flex-grow-1 py-4">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
 
-                    <div class="card-body text-center">
-                        <button type="button" class="btn btn-primary">
-                            Entrar
-                        </button>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <img src="imagenes/Nike-Logo.png" class="card-img-top" alt="Logo de Nike">
+                        <div class="card-body text-center">
+                            <a href="Nike.html" class="btn btn-primary btn-sm">Entrar</a>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- KAPPA -->
-            <div class="col-12 col-sm-6 col-lg-4">
-                <div class="card h-100">
-                    <img src="imagenes/Logo Kappa.webp" class="card-img-top" alt="Logo de Kappa">
-
-                    <div class="card-body text-center">
-                        <button type="button" class="btn btn-primary">
-                            Entrar
-                        </button>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <img src="imagenes/adidas logo.webp" class="card-img-top" alt="Logo de Adidas">
+                        <div class="card-body text-center">
+                            <a href="Adidas.html" class="btn btn-primary btn-sm">Entrar</a>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- VANS -->
-            <div class="col-12 col-sm-6 col-lg-4">
-                <div class="card h-100">
-                    <img src="imagenes/Logo Vans.jpg" class="card-img-top" alt="Logo de Vans">
-
-                    <div class="card-body text-center">
-                        <button type="button" class="btn btn-primary">
-                            Entrar
-                        </button>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <img src="imagenes/Logo Puma.jpg" class="card-img-top" alt="Logo de Puma">
+                        <div class="card-body text-center">
+                            <a href="Puma.html" class="btn btn-primary btn-sm">Entrar</a>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- NIKE -->
-            <div class="col-12 col-sm-6 col-lg-4">
-                <div class="card h-100">
-                    <img src="imagenes/8cb64bb5-3024-4bf0-a60a-c7b265d580d2.png" class="card-img-top"
-                        alt="Logo de Nike">
-
-                    <div class="card-body text-center">
-                        <button type="button" class="btn btn-primary">
-                            Entrar
-                        </button>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <img src="imagenes/Logo Kappa.webp" class="card-img-top" alt="Logo de Kappa">
+                        <div class="card-body text-center">
+                            <a href="kappa.html" class="btn btn-primary btn-sm">Entrar</a>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-        </div>
-    </div>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <img src="imagenes/Logo Vans.jpg" class="card-img-top" alt="Logo de Vans">
+                        <div class="card-body text-center">
+                            <a href="Vans.html" class="btn btn-primary btn-sm">Entrar</a>
+                        </div>
+                    </div>
+                </div>
 
-
-    <div>
-        <div class="card" style="width: 18rem;">
-            <img src="imagenes/Nike-Logo.png" class="card-img-top" alt="Logo de Nike">
-            <div class="card-body">
-                <button type="button" class="btn btn-primary"
-                    style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
-                    Navegar
-                </button>
             </div>
         </div>
+    </main>
 
-        <div class="card" style="width: 18rem;">
-            <img src="imagenes/adidas logo.webp" class="card-img-top" alt="Logo de Adidas">
-            <div class="card-body">
-                <button type="button" class="btn btn-primary"
-                    style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
-                    Navegar
-                </button>
-            </div>
-        </div>
+   
 
-        <div class="card" style="width: 18rem;">
-            <img src="imagenes/Logo Puma.jpg" class="card-img-top" alt="Logo de Puma">
-            <div class="card-body">
-                <button type="button" class="btn btn-primary"
-                    style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
-                    Navegar
-                </button>
-            </div>
-        </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 
-        <div class="card" style="width: 18rem;">
-            <img src="imagenes/Logo Kappa.webp" class="card-img-top" alt="Logo de Kappa">
-            <div class="card-body">
-                <button type="button" class="btn btn-primary"
-                    style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
-                    Navegar
-                </button>
-            </div>
-        </div>
-
-        <div class="card" style="width: 18rem;">
-            <img src="imagenes/Logo Vans.jpg" class="card-img-top" alt="Logo de Vans">
-            <div class="card-body">
-                <button type="button" class="btn btn-primary"
-                    style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
-                    Navegar
-                </button>
-            </div>
-        </div>
-
-    </div>
+</html>
